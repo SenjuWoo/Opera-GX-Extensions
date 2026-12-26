@@ -1,6 +1,12 @@
 # Changelog
 
-Per-release, per-component notes ship with each release in `Release/` (latest: [CHANGELOG-2026.11.26.txt](Release/CHANGELOG-2026.11.26.txt)). This file records repository changes between releases.
+Per-release, per-component notes ship with each release in `Release/` (latest: [CHANGELOG-2026.12.25.txt](Release/CHANGELOG-2026.12.25.txt)). This file records repository changes between releases.
+
+## v2026.12.25
+
+- NEXUS Research 1.0.5: marked 18.4.4 (supersedes Dependabot #12) and `@types/chrome` 0.3.10 for the source build (supersedes #13). Bundle rebuilt and synced; runtime parity verified. Eleven Markdown samples, hostile HTML included, give the same parser output as marked 18.2.1 except one: a code block whose closing fence is followed by a tab now closes.
+- NEXUS Research 1.0.5 ships as a ZIP only, for the reason given in [DECISIONS.md](DECISIONS.md). The 1.0.3 `.crx` stays in the release as the newest signed build.
+- The other eight extensions and Companion 1.3.2 are unchanged; their release files are carried over byte for byte.
 
 ## v2026.11.26
 

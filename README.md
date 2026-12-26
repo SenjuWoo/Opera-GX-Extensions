@@ -31,7 +31,7 @@ Site resources, threat feeds and downloads still use the network.
 | [NebulaGrab](extensions/nebulagrab) | 1.3.3 | Media detector with resumable downloads, HLS / DASH fragment capture, Smart Fetch |
 | [PopShield GX](extensions/popshield-gx) | 1.0.4 | Popup, popunder, click-hijack and interstitial blocker — behavioural, not blocklist-driven |
 | [Nocturne Scrollbars GX](extensions/nocturne-scrollbars-gx) | 1.1.2 | Dark modern scrollbars with presets, per-site profiles, adaptive contrast |
-| [NEXUS Research](extensions/nexus-research) | 1.0.4 | Deep web research through OpenRouter with page intelligence and citations |
+| [NEXUS Research](extensions/nexus-research) | 1.0.5 | Deep web research through OpenRouter with page intelligence and citations |
 | [OLED Forge GX](extensions/oled-forge-gx) | 1.0.3 | True-black OLED treatment |
 | [PrismShot GX](extensions/prismshot-gx) | 1.0.2 | Video frame capture |
 
@@ -63,9 +63,9 @@ Download the `.crx` for what you want from the [latest release](https://github.c
 
 Chrome, Edge and Brave reject any `.crx` without a Web Store publisher signature. On those, use the `.zip`: unpack it, then Developer mode → Load unpacked.
 
-**NEXUS Research 1.0.4 ships as a `.zip` only.** Its newest signed `.crx` is 1.0.3, which stays in the release until the signing key is available again (see [Signing keys](#signing-keys)). The 1.0.4 ZIP carries the same pinned key, so it loads unpacked under the same extension ID. Loading it over an installed 1.0.3 `.crx` has not been tested; if you depend on saved research sessions, keep a backup copy first (the sessions archive has EXPORT JSON; there is no import), or stay on 1.0.3. 1.0.4 is a dependency refresh: rendered answers are identical.
+**NEXUS Research 1.0.5 ships as a `.zip` only.** Its newest signed `.crx` is 1.0.3, which stays in the release until the signing key is available again (see [Signing keys](#signing-keys)). The 1.0.5 ZIP carries the same pinned key, so it loads unpacked under the same extension ID. Loading it over an installed 1.0.3 `.crx` has not been tested; if you depend on saved research sessions, keep a backup copy first (the sessions archive has EXPORT JSON; there is no import), or stay on 1.0.3. 1.0.5 updates the Markdown parser; the only change in rendered answers is that a code block closed with a trailing tab now ends where it should.
 
-Latest packaged GitHub release: [v2026.11.26](https://github.com/SenjuWoo/Opera-GX-Extensions/releases/tag/v2026.11.26) (NEXUS Research 1.0.4 ZIP plus the unchanged signed packages of the other eight extensions and Companion 1.3.2). Changelogs: [2026.11.26](Release/CHANGELOG-2026.11.26.txt), [2026.10.13](Release/CHANGELOG-2026.10.13.txt). See the [maintenance audit](AUDIT-2026-10-13.md).
+Latest packaged GitHub release: [v2026.12.25](https://github.com/SenjuWoo/Opera-GX-Extensions/releases/tag/v2026.12.25) (NEXUS Research 1.0.5 ZIP plus the unchanged signed packages of the other eight extensions and Companion 1.3.2). Changelogs: [2026.12.25](Release/CHANGELOG-2026.12.25.txt), [2026.11.26](Release/CHANGELOG-2026.11.26.txt), [2026.10.13](Release/CHANGELOG-2026.10.13.txt). See the [maintenance audit](AUDIT-2026-10-13.md).
 
 ## Build
 
