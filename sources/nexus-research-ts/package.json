@@ -13,7 +13,7 @@
     "package": "npm run clean && npm run typecheck && npm run build && node package.mjs"
   },
   "dependencies": {
-    "dompurify": "3.5.0",
+    "dompurify": "3.5.2",
     "marked": "^18.4.4"
   },
   "devDependencies": {
